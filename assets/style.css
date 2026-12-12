@@ -576,3 +576,7 @@ nav.main a{white-space:nowrap;padding-inline:10px}
 header .btn{white-space:nowrap}
 @media (max-width:1280px){nav.main a{padding-inline:7px;font-size:14.5px}}
 @media (max-width:640px){header .logo img{height:36px}}
+/* Dec 2026: one more menu item (halal meat) */
+.hdr-cta{white-space:nowrap}
+@media (max-width:1560px) and (min-width:1101px){nav.main a{padding-inline:6px;font-size:14px}header .wrap{gap:12px}}
+@media (max-width:1280px) and (min-width:1101px){nav.main a{padding-inline:4px;font-size:13px}}
